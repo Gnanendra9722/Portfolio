@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/76d6609008.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="./image1.jpg" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#portfolio">portfolio</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>FrontEnd Developer/Python Developer</p>
+                <h1>Hi, I'm <span>Gnanendra</span> <br> <span>Pasupuleti</span> From India</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- About -->
+    <div id="about" class="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./my photo.jpg" class="myimage">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+                        Results-oriented Electronics and Communication Engineering student (2025 Batch) with strong hands-on skills in Python, 
+                        MySQL, JavaScript, HTML, and CSS. Possesses robust problem-solving skills honed through software development projects 
+                        and a passion for competitive coding. Eager to apply technical knowledge and adaptability to a challenging software 
+                        development role. 
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skils</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>FrontEnd</span><br>Designing Web Interfaces</li>
+                            <li><span>Python</span><br>Backend</li>
+                            <li><span>MySql</span><br>Databases</li>
+                            <li><span>Git</span><br></li>
+                            <li><span>Github</span><br></li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2021-2025</span><br>B.TECH AT RGUKT SRIKAKULAM</li>
+                            <li><span>2019-2021</span><br>PUC AT RGUKT SRIKAKULAM</li>
+                            <li><span>2018-2019</span><br>10th AT Z.P.BOYS.HIGH SCHOOL</li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+     <div id="Services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2 >Web design</h2>
+                    <p>I build modern, responsive, and user-friendly websites from the ground up. Using my skills in HTML, CSS, and JavaScript, I create fast, engaging, and mobile-first web experiences.</p>
+                    <a href="">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2 >Python</h2>
+                    <p>I use Python to bring complex ideas to life. With a strong foundation in data structures and algorithms, I enjoy tackling challenging problems, as demonstrated through my competitive coding practice.</p>
+                    <a href="">Learn more</a>
+                </div>
+                <!-- <div>
+                    <h2 >Python</h2>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus, quidem! Dolore vero doloribus cupiditate velit, quaerat nobis molestias quam et.</p>
+                    <a href="">Learn more</a>
+                </div> -->
+            </div>
+        </div>
+     </div>
+
+
+     <!-- ------------------------------portfolio-------------------- -->
+
+     <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="./imges/work-1.png" alt="">
+                    <div class="layer">
+                        <h3>Calculator</h3>
+                        <p>This website is for simple calculations for normal usage</p>
+                        <a href="https://gnanendra9722.github.io/caluculator/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="./imges/work-2.png" alt="">
+                    <div class="layer">
+                        <h3>chat bot</h3>
+                        <p>This is used to know if you have to what disease you base on symptoms(this built for few only)</p>
+                        <a href="https://gnanendrachatbot.netlify.app/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="./imges/work-3.png" alt="">
+                    <div class="layer">
+                        <h3>My codes</h3>
+                        <p>This my practice work and my mini-tasks on python and frontend</p>
+                        <a href="https://github.com/Gnanendra9722?tab=repositories" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn"> See more</a>
+        </div>
+     </div>
+<!-- ----------------------------------------------contact ------------------------------------------------------->
+     <div id="Contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>gnanendrapasupuleti07@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+91 9515703864</p>
+                    <div class="social-icons">
+                        <a href="https://x.com/gnanendra9515" target="_blank"><i class="fa-brands fa-square-x-twitter" ></i></i></a>
+                        <a href="https://www.linkedin.com/in/pasupuleti-gnanendra-ab3769227/" target="_blank"><i class="fa-brands fa-square-linkedin"></i></a>
+                        <a href="https://www.instagram.com/gnanendrapasupuleti/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a href="./imges/Gnanendra_pasupuleti.pdf" /Download class="btn btn2">Download Resume</a>
+                </div>
+                <div class="contact-right">
+                    <form action="https://formspree.io/f/xeovqgwg" method="post">
+                        
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; Gnanendra. </i></p>
+        </div>
+        
+     </div>
+
+
+     <script src="./index.js"></script>
+</body>
+</html>
